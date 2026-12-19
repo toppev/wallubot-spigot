@@ -2,18 +2,17 @@
 
 <https://wallubot.com> is a support chatbot for automating customer support mainly on Discord.
 
-This plugin allows you to connect your Minecraft server to Wallubot and provide support on any Spigot server (starting from 1.8.8 and up to the latest version).
+This plugin allows you to connect your Minecraft server to Wallubot and provide support on any Spigot server (starting from 1.8.8).
 
 ## Installing the plugin
 
 1. Download the latest version from [releases](https://github.com/toppev/wallubot-spigot/releases) (`Assets -> wallubot-spigot-x.y.z-SNAPSHOT-all.jar`)
-2. Click "Watch" to be notified of new updates (optional).
-3. Drop the jar file in your `plugins/` directory.
-4. Start the server and configure the `plugins/WallubotSpigot/config.yml`.
+2. Drop the jar file in your `plugins/` directory.
+3. Start the server and configure the `plugins/WallubotSpigot/config.yml`.
     1. Get the API key from <https://panel.wallubot.com/addons>
     2. Set the API key in the config file and configure the rest of the settings.
     3. Save the config.yml
-5. Restart the server or reload the configuration with `/wallu reload`.
+4. Restart the server or reload the configuration with `/wallu reload`.
 
 ## Development
 
